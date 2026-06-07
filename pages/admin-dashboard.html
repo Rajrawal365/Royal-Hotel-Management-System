@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Royal Hotel Admin Dashboard</title>
+
+<link rel="stylesheet" href="../css/style.css">
+
+<style>
+
+body{
+    background:#0b0b14;
+    color:white;
+    font-family:Arial,sans-serif;
+}
+
+.dashboard{
+    padding:40px;
+}
+
+.dashboard h1{
+    color:#d4af37;
+    margin-bottom:30px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.card{
+    background:#151523;
+    padding:25px;
+    border-radius:15px;
+    border:1px solid rgba(212,175,55,.3);
+}
+
+.card h3{
+    color:#d4af37;
+    margin-bottom:10px;
+}
+
+.value{
+    font-size:32px;
+    font-weight:bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<h1>👑 Royal Hotel Admin Dashboard</h1>
+
+<div class="cards">
+
+<div class="card">
+    <h3>Total Rooms</h3>
+    <div class="value">120</div>
+</div>
+
+<div class="card">
+    <h3>Occupied Rooms</h3>
+    <div class="value">84</div>
+</div>
+
+<div class="card">
+    <h3>Parking Slots</h3>
+    <div class="value">48</div>
+</div>
+
+<div class="card">
+    <h3>Revenue Today</h3>
+    <div class="value">₹85,000</div>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

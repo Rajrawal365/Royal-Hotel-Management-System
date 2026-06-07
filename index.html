@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Royal Hotel — Luxury Stays, Best Prices</title>
+  <meta name="description" content="Book your perfect luxury hotel room at Royal Hotel. Instant confirmation, real-time billing, and unforgettable stays.">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Favicons -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👑</text></svg>">
+</head>
+<body>
+
+  <!-- ═══ NAVBAR ═══ -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="nav-logo">👑 Royal<span>Hotel</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#rooms">Rooms</a></li>
+      <li><a href="#booking">Book Now</a></li>
+      <li><a href="#features">Amenities</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="pages/login.html" class="btn-nav-login">Sign In</a>
+      <a href="#booking" class="btn-nav-book">Book Now</a>
+    </div>
+    <div class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-particles"></div>
+    <div class="hero-content">
+      <div class="hero-badge">✦ India's Most Awarded Hotel</div>
+      <h1>
+        Luxury Stays,
+        <em>Best Prices</em>
+      </h1>
+      <p>Book your perfect room with instant confirmation and unmatched hospitality.</p>
+      <div class="hero-actions">
+        <a href="#booking" class="btn-hero-primary">✦ Book Your Stay</a>
+        <a href="#rooms"   class="btn-hero-secondary">Explore Rooms</a>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-num">500+</span>
+        <span class="stat-label">Rooms</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">4.9★</span>
+        <span class="stat-label">Rating</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-num">25K+</span>
+        <span class="stat-label">Happy Guests</span>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══ ROOMS ═══ -->
+  <section class="section rooms-section" id="rooms">
+    <div class="rooms-header">
+      <div class="section-label">Our Rooms</div>
+      <h2 class="section-title">Choose Your Perfect Stay</h2>
+      <p class="section-subtitle">From elegant Deluxe Rooms to the exclusive Presidential Suite — every space is crafted for the extraordinary.</p>
+    </div>
+    <div class="rooms-grid" id="roomsGrid">
+      <!-- Populated by main.js -->
+    </div>
+  </section>
+
+
+  <section id="virtual-tour" class="virtual-tour">
+    <div class="container">
+
+        <h2>🏨 Virtual Hotel Tour</h2>
+        <p>Explore our hotel before booking.</p>
+
+        <div class="tour-container">
+
+            <iframe
+                width="100%"
+                height="500"
+                src="https://www.youtube.com/embed/Scxs7L0vhZ4"
+                title="Virtual Hotel Tour"
+                frameborder="0"
+                allowfullscreen>
+            </iframe>
+
+        </div>
+
+    </div>
+</section>
+
+
+  <!-- ═══ BOOKING + BILL ═══ -->
+  <section class="section booking-section" id="booking">
+    <div style="text-align:center;margin-bottom:3rem;">
+      <div class="section-label">Reservations</div>
+      <h2 class="section-title">Complete Your Booking</h2>
+      <p class="section-subtitle">Fill in your details and enjoy instant confirmation with real-time pricing.</p>
+    </div>
+
+    <div class="booking-wrapper">
+      
+
+   
+      
+      <!-- FORM -->
+  
+   
+
+
+
+      <div class="booking-form-wrap fade-up">
+        <h3 class="form-title">Guest Information</h3>
+        <p class="form-subtitle">All fields marked * are required.</p>
+        <form id="bookingForm" novalidate autocomplete="off">
+          <div class="form-grid">
+
+            <div class="form-group">
+              <label class="form-label" for="fullName">Full Name *</label>
+              <input class="form-input" type="text" id="fullName" placeholder="Raj Rawal" required>
+              <span class="form-error" id="fullNameError"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="email">Email Address *</label>
+              <input class="form-input" type="email" id="email" placeholder="raj@email.com" required>
+              <span class="form-error" id="emailError"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="phone">Phone Number *</label>
+              <input class="form-input" type="tel" id="phone" placeholder="9876543210" maxlength="10" required>
+              <span class="form-error" id="phoneError"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="location">City / Location *</label>
+              <input class="form-input" type="text" id="location" placeholder="New Delhi" required>
+              <span class="form-error" id="locationError"></span>
+            </div>
+            <div class="form-group full">
+    <label class="form-label">Need Parking?</label>
+
+    <select class="form-select" id="parkingRequired">
+        <option value="no">No</option>
+        <option value="yes">Yes</option>
+    </select>
+</div>
+
+<div id="parkingOptions" style="display:none;">
+
+    <div class="form-group">
+        <label class="form-label">Vehicle Type</label>
+
+        <select class="form-select" id="vehicleType">
+            <option value="bike">Bike</option>
+            <option value="car">Car</option>
+            <option value="suv">SUV</option>
+            <option value="ev">EV Vehicle</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label>
+            <input type="checkbox" id="evCharging">
+            Need EV Charging Station
+        </label>
+    </div>
+
+</div>
+
+            <div class="form-group">
+              <label class="form-label" for="checkIn">Check-in Date *</label>
+              <input class="form-input" type="date" id="checkIn" required>
+              <span class="form-error" id="checkInError"></span>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="checkOut">Check-out Date *</label>
+              <input class="form-input" type="date" id="checkOut" required>
+              <span class="form-error" id="checkOutError"></span>
+            </div>
+
+            <div class="form-group full">
+              <label class="form-label" for="roomType">Room Type *</label>
+              <div class="select-wrap">
+                <select class="form-select" id="roomType" required>
+                  <option value="">— Select a room —</option>
+                  <option value="deluxe">Deluxe Room — ₹3,000/night</option>
+                  <option value="premium">Premium Suite — ₹5,000/night</option>
+                  <option value="presidential">Presidential Suite — ₹12,000/night</option>
+                </select>
+              </div>
+              <span class="form-error" id="roomTypeError"></span>
+            </div>
+
+            <div class="form-group full">
+              <label class="form-label" for="promoCode">Promo Code</label>
+              <div class="promo-wrap">
+                <input class="form-input" type="text" id="promoCode" placeholder="e.g. ROYAL20">
+                <button class="btn-apply-promo" type="button" id="applyPromo">Apply</button>
+              </div>
+              <div class="promo-msg" id="promoMsg"></div>
+            </div>
+
+            <div class="form-group full" style="margin-top:0.5rem;">
+              <label style="font-size:0.78rem;color:var(--muted);display:flex;align-items:flex-start;gap:0.5rem;cursor:pointer;">
+                <input type="checkbox" id="agreeTerms" style="margin-top:2px;accent-color:var(--gold);" required>
+                I agree to the <a href="#" style="color:var(--gold);">Terms & Conditions</a> and <a href="#" style="color:var(--gold);">Cancellation Policy</a>.
+              </label>
+            </div>
+
+          </div>
+          <button class="btn-confirm" type="submit" id="confirmBtn">
+            ✦ Confirm Booking
+          </button>
+        </form>
+      </div>
+
+      <!-- BILL PANEL -->
+      <div class="bill-card fade-up" id="billCard">
+        <!-- Populated by main.js -->
+      </div>
+    </div>
+  </section>
+  <section class="emergency-section">
+
+    <h2>🚨 Emergency Assistance</h2>
+
+    <p>Need immediate help? Contact our support team.</p>
+
+    <div class="emergency-buttons">
+
+        <button onclick="callReception()">
+            🏨 Reception
+        </button>
+
+        <button onclick="callSecurity()">
+            🛡 Security
+        </button>
+
+        <button onclick="callDoctor()">
+            🏥 Doctor
+        </button>
+
+        <button onclick="callParking()">
+            🚗 Parking Help
+        </button>
+
+    </div>
+
+</section>
+
+
+  <!-- ═══ FEATURES ═══ -->
+  <section class="section features-section" id="features">
+    <div style="text-align:center;margin-bottom:1rem;">
+      <div class="section-label">Why Royal Hotel</div>
+      <h2 class="section-title">An Unmatched Experience</h2>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card fade-up">
+        <span class="feature-icon">🚀</span>
+        <h4 class="feature-name">Instant Confirmation</h4>
+        <p class="feature-desc">Receive your booking ID and confirmation the moment you click confirm — no waiting, no hassle.</p>
+      </div>
+      <div class="feature-card fade-up">
+        <span class="feature-icon">💰</span>
+        <h4 class="feature-name">Best Rate Guarantee</h4>
+        <p class="feature-desc">Book directly with us and we guarantee the lowest price. Found cheaper? We'll match it.</p>
+      </div>
+      <div class="feature-card fade-up">
+        <span class="feature-icon">🔒</span>
+        <h4 class="feature-name">Secure Booking</h4>
+        <p class="feature-desc">End-to-end encrypted transactions. Your personal data is always safe with us.</p>
+      </div>
+      <div class="feature-card fade-up">
+        <span class="feature-icon">🌐</span>
+        <h4 class="feature-name">24/7 Concierge</h4>
+        <p class="feature-desc">Round-the-clock multilingual support via chat, email, or phone for all your needs.</p>
+      </div>
+      <div class="feature-card fade-up">
+        <span class="feature-icon">🍽</span>
+        <h4 class="feature-name">Fine Dining Included</h4>
+        <p class="feature-desc">Premium suites include complimentary gourmet breakfast and evening cocktails.</p>
+      </div>
+      <div class="feature-card fade-up">
+        <span class="feature-icon">♻️</span>
+        <h4 class="feature-name">Free Cancellation</h4>
+        <p class="feature-desc">Cancel up to 24 hours before check-in for a full refund — no questions asked.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer>
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand-name">👑 Royal Hotel</div>
+        <p class="footer-tagline">Crafting extraordinary stays since 2010. Where luxury meets warmth, every single day.</p>
+        <div class="footer-social">
+          <a class="social-btn" href="#" aria-label="Instagram">📸</a>
+          <a class="social-btn" href="#" aria-label="Facebook">📘</a>
+          <a class="social-btn" href="#" aria-label="Twitter">🐦</a>
+          <a class="social-btn" href="#" aria-label="YouTube">▶️</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#rooms">Rooms</a></li>
+          <li><a href="#booking">Book Now</a></li>
+          <li><a href="#features">Amenities</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Account</h4>
+        <ul>
+          <li><a href="pages/login.html">Sign In</a></li>
+          <li><a href="pages/login.html?tab=register">Register</a></li>
+          <li><a href="#">My Bookings</a></li>
+          <li><a href="#">Loyalty Club</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="#">+91 70783 01865</a></li>
+          <li><a href="#">reservations@royalhotel.in</a></li>
+          <li><a href="#">Sector 62, Noida, UP</a></li>
+          <li><a href="#">Support Chat</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Royal Hotel — Galgotias University Project. All rights reserved.</span>
+      <span>Designed by RAJ RAWAL (23SCSE1010344)</span>
+    </div>
+  </footer>
+
+  <!-- ═══ CONFIRMATION MODAL ═══ -->
+  <div class="modal-overlay" id="confirmModal" onclick="if(event.target===this)closeModal()">
+    <!-- Populated by main.js -->
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Customer Dashboard</title>
+
+<link rel="stylesheet" href="../css/style.css">
+
+<style>
+
+body{
+    background:#0b0b14;
+    color:white;
+    font-family:Arial,sans-serif;
+}
+
+.dashboard{
+    padding:40px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.card{
+    background:#151523;
+    padding:25px;
+    border-radius:15px;
+    border:1px solid rgba(212,175,55,.3);
+}
+
+.card h3{
+    color:#d4af37;
+}
+
+.value{
+    font-size:28px;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<h1>👤 Customer Dashboard</h1>
+
+<div class="cards">
+
+<div class="card">
+<h3>My Bookings</h3>
+<div class="value">2</div>
+</div>
+
+<div class="card">
+<h3>Parking Slot</h3>
+<div class="value">P-42</div>
+</div>
+
+<div class="card">
+<h3>Reward Points</h3>
+<div class="value">1250</div>
+</div>
+
+<div class="card">
+<h3>Membership</h3>
+<div class="value">Gold</div>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
